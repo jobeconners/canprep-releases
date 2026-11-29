@@ -192,11 +192,15 @@ version is then used the next time you open the app.
 If CANprep says it is older than your progress data and cannot install a newer version by itself, download the
 newest version from this page; your progress stays.
 
-**Mac, version 2.2: choose the look of the app.** CANprep 2 for Mac can now be shown in 22 styles besides the
-original one. Each style changes the colours, the type, the logo and how every page is laid out. Choose one in
-**Settings** → **Style**, where you can flip through large previews and also add a texture (grain, paper or a
-grid) to any style. **Classic** is the original look and stays the default. Nothing else changes, and there is
-nothing to import. The test screens keep their exam look in every style.
+**Mac, version 2.3: scenes.** CANprep 2 for Mac adds 11 scenes to **Settings** → **Style**: The Sentence, Window
+hour, X-ray, Inflatable, Phosphor, Farm year, Odometer, Towers at night, Night train, Greenhouse and Radio dial. Each
+scene draws your own progress as a place, on every page: Towers at night, for example, is a skyline where each
+subject is a tower whose windows light up as you learn it. Point at any part of a scene to see its figures, or use
+the **?** button on the page to see what the picture shows. Each scene has its own logo and a little slow motion
+(it stops when the window is in the background or when Reduce Motion is on). The test screens keep their exam look.
+Seven of the older styles were retired (Soft colour, Risograph, Lab notebook, Vital signs, Bauhaus, Neo-brutalist
+and the old Greenhouse style); if you used one, CANprep shows **Classic** until you pick another. The texture
+option is gone; each style keeps its own. Nothing to import.
 
 **Macs: CANprep 2 is the Mac app from now on.** On a Mac with macOS 14 or newer, CANprep 1 moves to CANprep 2 by
 itself: after an update, the next time you quit CANprep it replaces itself, and the next time you open it (from the
