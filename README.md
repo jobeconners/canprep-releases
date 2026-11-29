@@ -198,8 +198,9 @@ scene draws your own progress as a place, on every page: Towers at night, for ex
 subject is a tower whose windows light up as you learn it. Point at any part of a scene to see its figures, or use
 the **?** button on the page to see what the picture shows. Each scene has its own logo and a little slow motion
 (it stops when the window is in the background or when Reduce Motion is on). The test screens keep their exam look.
-Seven of the older styles were retired (Soft colour, Risograph, Lab notebook, Vital signs, Bauhaus, Neo-brutalist
-and the old Greenhouse style); if you used one, CANprep shows **Classic** until you pick another. The texture
+Six of the older styles were retired (Soft colour, Risograph, Lab notebook, Vital signs, Bauhaus and
+Neo-brutalist); if you used one, CANprep shows **Classic** until you pick another. The older Greenhouse style stays,
+renamed **Botanical** (2.3.1), so it is not confused with the Greenhouse scene. The texture
 option is gone; each style keeps its own. Nothing to import.
 
 **Macs: CANprep 2 is the Mac app from now on.** On a Mac with macOS 14 or newer, CANprep 1 moves to CANprep 2 by
