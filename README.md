@@ -210,6 +210,11 @@ night), the picture follows the window as you resize it, and Night train's trees
 Radio dial is redrawn. Three older styles were retired (Anatomy atlas, Blueprint and Velvet dusk); if you used one,
 CANprep shows **Classic** until you pick another. Nothing to import.
 
+**Mac 2.3.3: Snowfall, and better scenes.** Snowfall (a snowed-in town where each subject is a road the plough
+clears as you study) joins the scenes. Night train, Farm year, X-ray, Inflatable and Odometer are redrawn: each
+subject is named in the picture, the motion is easier to see, the lower page belongs to the scene, and Performance
+prints every subject's figures. Nothing to import.
+
 **Macs: CANprep 2 is the Mac app from now on.** On a Mac with macOS 14 or newer, CANprep 1 moves to CANprep 2 by
 itself: after an update, the next time you quit CANprep it replaces itself, and the next time you open it (from the
 Dock, Applications or Spotlight, as always) it is CANprep 2. Your answers, tests, notes, flags, highlights, notebook,
