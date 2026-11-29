@@ -203,6 +203,13 @@ Neo-brutalist); if you used one, CANprep shows **Classic** until you pick anothe
 renamed **Botanical** (2.3.1), so it is not confused with the Greenhouse scene. The texture
 option is gone; each style keeps its own. Nothing to import.
 
+**Mac 2.3.2: seven more scenes.** Darkroom, Night shift, Bakery, Wind farm, Laundromat, Orrery and Microscope join
+the scenes in **Settings** → **Style**. On Home and Performance the scene now carries on down the whole page, the
+subjects are named in each picture, the Settings previews fill their card (Greenhouse and Window hour show day and
+night), the picture follows the window as you resize it, and Night train's trees and poles pass at the right speeds.
+Radio dial is redrawn. Three older styles were retired (Anatomy atlas, Blueprint and Velvet dusk); if you used one,
+CANprep shows **Classic** until you pick another. Nothing to import.
+
 **Macs: CANprep 2 is the Mac app from now on.** On a Mac with macOS 14 or newer, CANprep 1 moves to CANprep 2 by
 itself: after an update, the next time you quit CANprep it replaces itself, and the next time you open it (from the
 Dock, Applications or Spotlight, as always) it is CANprep 2. Your answers, tests, notes, flags, highlights, notebook,
