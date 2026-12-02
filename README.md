@@ -215,6 +215,21 @@ clears as you study) joins the scenes. Night train, Farm year, X-ray, Inflatable
 subject is named in the picture, the motion is easier to see, the lower page belongs to the scene, and Performance
 prints every subject's figures. Nothing to import.
 
+**Anki: cards for your hard topics.** If you use Anki, CANprep can pick the cards that fit the topics you are finding
+hard and hand them to Anki; Anki keeps its own schedule. One-time setup: on Home, **Set up Anki** (or **Settings** →
+**Anki**). Point CANprep at your Anki folder once; it finds your profile (choose one if you have several) and reads a
+copy of your collection. It never changes anything in Anki's folder. To send cards to Anki, keep Anki open with the
+AnkiConnect add-on (in Anki: **Tools** → **Add-ons** → **Get Add-ons…**, paste the code `2055492159`, restart Anki;
+the code is shown in Settings with a Copy button). CANprep then shows how many cards fit on Home: choose how many and
+click **Send to Anki**. They are tagged `CANprep::<date>` and gathered in the deck `CANprep::Today` (moved back the
+next time you send). CANprep never deletes, edits or reschedules a card, and unsuspends cards only if you allow it.
+AnKing users get exact matches from the UWorld tags at once. **Optional, one-time download:** the matching models
+(about 112 MB, in **Settings** → **Anki**, **Get matching**) run on this computer and find cards beyond AnKing's
+question tags, for any question and your own decks. They work in the background, only on power, and pause during
+tests and on battery. **Remove** deletes them again. Without AnkiConnect you get a search to paste into Anki instead. On Windows and older Macs, the
+matching models need CANprep 1.3.4 downloaded once from this page (an app that updated itself from 1.3.3 or earlier
+lacks the part that runs them; your progress stays). Not available on Intel Macs.
+
 **Macs: CANprep 2 is the Mac app from now on.** On a Mac with macOS 14 or newer, CANprep 1 moves to CANprep 2 by
 itself: after an update, the next time you quit CANprep it replaces itself, and the next time you open it (from the
 Dock, Applications or Spotlight, as always) it is CANprep 2. Your answers, tests, notes, flags, highlights, notebook,
