@@ -32,10 +32,10 @@ shared this page with you. The app calls it the "content file". There is one fil
 
 | Your computer | Click to download |
 | --- | --- |
-| Windows | **[Download for Windows](https://github.com/jobeconners/canprep-releases/releases/download/v1.3.8/CANprep-1.3.8-windows-x64.zip)** |
-| Mac with macOS 14 or newer (any Mac) | **[Download for Mac](https://github.com/jobeconners/canprep-releases/releases/download/v1.3.8/CANprep-2.3.13-mac.zip)** |
-| Mac with macOS 12 or 13, Apple M1, M2, M3… | **[Download for older Macs, Apple silicon](https://github.com/jobeconners/canprep-releases/releases/download/v1.3.8/CANprep-1.3.8-mac-arm64.zip)** |
-| Mac with macOS 12 or 13, Intel | **[Download for older Macs, Intel](https://github.com/jobeconners/canprep-releases/releases/download/v1.3.8/CANprep-1.3.8-mac-intel.zip)** |
+| Windows | **[Download for Windows](https://github.com/jobeconners/canprep-releases/releases/download/v1.3.9/CANprep-1.3.9-windows-x64.zip)** |
+| Mac with macOS 14 or newer (any Mac) | **[Download for Mac](https://github.com/jobeconners/canprep-releases/releases/download/v1.3.9/CANprep-2.3.13-mac.zip)** |
+| Mac with macOS 12 or 13, Apple M1, M2, M3… | **[Download for older Macs, Apple silicon](https://github.com/jobeconners/canprep-releases/releases/download/v1.3.9/CANprep-1.3.9-mac-arm64.zip)** |
+| Mac with macOS 12 or 13, Intel | **[Download for older Macs, Intel](https://github.com/jobeconners/canprep-releases/releases/download/v1.3.9/CANprep-1.3.9-mac-intel.zip)** |
 
 **If a link opens a page instead of downloading:** scroll to the bottom of that page to **Assets (1)** (click the
 word **Assets** if no list of files shows) and click the zip for your computer **(2)**: `…-windows-x64.zip` for Windows,
@@ -236,6 +236,12 @@ plan and question banks are all kept. There is nothing to import again.
 - **Macs with macOS 12 or 13 stay on CANprep 1.** It keeps updating itself as before.
 - **A Mac that moves from CANprep 1 to 2** keeps its installed question banks and imports nothing. **A new Mac**
   with macOS 14 or newer needs the `.canprep` question file in Step 4, like any other computer.
+
+**Updating to versions 1.3.9 (Windows) and 2.3.14 (Mac) (the MCCQE Part I bank): import the question file once more.**
+The new question bank for the MCCQE Part I comes in the newest question file
+(`CANprep-content-2026120617.canprep` or later). After the app has updated, drop that file into Settings → Content
+as above. Until you do, the app works as before, without the new bank. Your answers, notes, flags, notebook and plan
+are kept.
 
 **Updating to version 1.1.0 (the study plan): import the question file once more.** The new study plan uses a map of
 the concepts each question tests, and that map comes in the newest question file
