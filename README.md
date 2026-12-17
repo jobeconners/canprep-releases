@@ -36,10 +36,10 @@ if you move it. **Done** hides a lecture for 21 days.
 
 | Your computer | Click to download |
 | --- | --- |
-| Windows | **[Download for Windows](https://github.com/jobeconners/canprep-releases/releases/download/v1.3.11/CANprep-1.3.11-windows-x64.zip)** |
-| Mac with macOS 14 or newer (any Mac) | **[Download for Mac](https://github.com/jobeconners/canprep-releases/releases/download/v1.3.11/CANprep-2.3.15-mac.zip)** |
-| Mac with macOS 12 or 13, Apple M1, M2, M3… | **[Download for older Macs, Apple silicon](https://github.com/jobeconners/canprep-releases/releases/download/v1.3.11/CANprep-1.3.11-mac-arm64.zip)** |
-| Mac with macOS 12 or 13, Intel | **[Download for older Macs, Intel](https://github.com/jobeconners/canprep-releases/releases/download/v1.3.11/CANprep-1.3.11-mac-intel.zip)** |
+| Windows | **[Download for Windows](https://github.com/jobeconners/canprep-releases/releases/download/v2.3.16/CANprep-1.3.11-windows-x64.zip)** |
+| Mac with macOS 14 or newer (any Mac) | **[Download for Mac](https://github.com/jobeconners/canprep-releases/releases/download/v2.3.16/CANprep-2.3.16-mac.zip)** |
+| Mac with macOS 12 or 13, Apple M1, M2, M3… | **[Download for older Macs, Apple silicon](https://github.com/jobeconners/canprep-releases/releases/download/v2.3.16/CANprep-1.3.11-mac-arm64.zip)** |
+| Mac with macOS 12 or 13, Intel | **[Download for older Macs, Intel](https://github.com/jobeconners/canprep-releases/releases/download/v2.3.16/CANprep-1.3.11-mac-intel.zip)** |
 
 **If a link opens a page instead of downloading:** scroll to the bottom of that page to **Assets (1)** (click the
 word **Assets** if no list of files shows) and click the zip for your computer **(2)**: `…-windows-x64.zip` for Windows,
